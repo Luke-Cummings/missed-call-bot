@@ -1,0 +1,12 @@
+{
+  "name": "missed-call-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Texts back anyone whose call goes unanswered, alerts the owner, and takes a voicemail. Runs on Vercel + Twilio.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
